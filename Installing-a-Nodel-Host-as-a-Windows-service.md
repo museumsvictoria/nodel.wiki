@@ -6,7 +6,7 @@ This uses `C:\MyXYZNodel` as the installation directory.
 
 * Copy all files into the `C:\MyXYZ` directory.
 
-* retitle the `nodelsvc.exe` executable file into suitable short titles, e.g. `MyXYZNodelsvc.exe`
+* retitle the `nodelsvc.exe` & `nodelsvcw.exe` (see note below) executable files into suitable short titles by changing the common prefix, e.g. `MyXYZNodelsvc.exe` & `MyXYZNodelsvcw.exe` respectively.
 
 ```bat
 
