@@ -5,7 +5,7 @@ This uses `C:\MyXYZNodel` as the installation directory.
 
 * Download the NT service wrapper files for Nodel (see the `nodel-windows\service` folder).
 
-* Copy all files into the `C:\MyXYZ` directory.
+* Copy all files into the `C:\MyXYZNodel` directory.
 
 * Retitle the `nodelsvc.exe` & `nodelsvcw.exe` (see note below) executable files into suitable short titles by changing the common prefix, e.g. `MyXYZNodelsvc.exe` & `MyXYZNodelsvcw.exe` respectively.
 
