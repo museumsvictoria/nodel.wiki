@@ -28,5 +28,7 @@ MyXYZnodelsvc.exe //IS --DisplayName "MyXYZ Nodel" --Startup auto --StartMode jv
 
 * Start the newly created service.
 
-## Note
+## Notes
 * `MyXYZnodelsvcw.exe` provides a convenient graphical user-interface to adjust some of the service arguments.
+
+* Apache Commons Daemon procrun full reference - <http://commons.apache.org/proper/commons-daemon/procrun.html>
