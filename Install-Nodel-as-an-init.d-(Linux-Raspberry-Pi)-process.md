@@ -43,27 +43,30 @@ sudo nano /etc/init.d/nodel
 # Setup variables
 EXEC="/usr/bin/jsvc"
 CWD="/opt/nodel"
-JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
+JAVA_HOME="/usr/lib/jvm/java-7-oracle/"
 CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
-PID=/var/run/jsvc.pid
+PID="/var/run/nodel.pid"
 
 do_exec() {
     $EXEC -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
+do_stop() {
+    $EXEC -stop -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
+}
+
 case "$1" in
     start)
-        echo "starting nodel"
         do_exec
             ;;
     stop)
-        do_exec "-stop"
+        do_stop
             ;;
     restart)
         if [ -f "$PID" ]; then
-            do_exec "-stop"
+            do_stop
             do_exec
         else
             echo "service not running, will do nothing"
