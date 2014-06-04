@@ -65,8 +65,8 @@ do_exec() {
     $EXEC -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
-function shutdown() {
-    do_exec "-stop"
+do_stop() {
+    $EXEC -stop -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
 echo "Starting Nodel"
