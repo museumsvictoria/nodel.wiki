@@ -71,35 +71,7 @@ Set execute permissions:
 sudo chmod a+x /etc/init.d/nodel
 ```
 
-Create Plist file:
+Add to startup
 ```
-sudo nano /Library/LaunchDaemons/org.apache.commons.jsvc.plist
-```
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC -//Apple Computer//DTD PLIST 1.0//EN http://www.apple.com/DTDs/PropertyList-1.0.dtd >
-<plist version="1.0">
-  <dict>
-    <key>Disabled</key>
-    <false/>
-    <key>Label</key>
-    <string>org.apache.commons.jsvc</string>
-    <key>ProgramArguments</key>
-    <array>
-      <string>/Library/Nodel/daemon.sh</string>
-      <string>start</string>
-    </array>
-    <key>RunAtLoad</key>
-    <true/>
-    <key>WorkingDirectory</key>
-    <string>/Library/Nodel</string>
-    <key>KeepAlive</key>
-    <true/>
-  </dict>
-</plist>
-```
-
-Load Plist
-```
-sudo launchctl load -w /Library/LaunchDaemons/org.apache.commons.jsvc.plist
-```
+sudo update-rc.d nodel defaults
+``
