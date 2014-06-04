@@ -43,7 +43,7 @@ sudo nano /etc/init.d/nodel
 # Setup variables
 EXEC="/usr/bin/jsvc"
 CWD="/opt/nodel"
-JAVA_HOME="/usr/lib/jvm/java-7-oracle/"
+JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
 CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
@@ -59,9 +59,11 @@ do_stop() {
 
 case "$1" in
     start)
+        echo "Starting Nodel"
         do_exec
             ;;
     stop)
+        echo "Stopping Nodel"
         do_stop
             ;;
     restart)
