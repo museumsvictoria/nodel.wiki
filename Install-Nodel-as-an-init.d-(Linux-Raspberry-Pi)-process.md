@@ -53,17 +53,28 @@ do_exec() {
     $EXEC -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
-function shutdown() {
-    do_exec "-stop"
-}
-
-echo "Starting Nodel"
-do_exec "&"
-
-trap shutdown HUP INT QUIT ABRT KILL ALRM TERM TSTP
-
-echo "Waiting for `cat $PID`"
-while ps -p `cat $PID` > /dev/null; do sleep 1; done
+case "$1" in
+    start)
+        echo "starting nodel"
+        do_exec
+            ;;
+    stop)
+        do_exec "-stop"
+            ;;
+    restart)
+        if [ -f "$PID" ]; then
+            do_exec "-stop"
+            do_exec
+        else
+            echo "service not running, will do nothing"
+            exit 1
+        fi
+            ;;
+    *)
+            echo "usage: daemon {start|stop|restart}" >&2
+            exit 3
+            ;;
+esac
 ```
 
 Set execute permissions:
