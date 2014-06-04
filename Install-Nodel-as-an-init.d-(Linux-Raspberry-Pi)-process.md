@@ -35,20 +35,16 @@ If the computer is multi-homed (has two or more active network interfaces) then 
 
 Create daemon startup script:
 ```
-sudo nano /Library/Nodel/daemon.sh 
+sudo nano /etc/init.d/nodel 
 ```
 ```
 #!/bin/sh
 
 # Setup variables
-EXEC="/Library/Nodel/jsvc"
-CWD="/Library/Nodel"
-# Comment/uncomment java version below
-# Java 6
-JAVA_HOME="/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home"
-# Java 7
-# JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_45.jdk/Contents/Home"
-CLASS_PATH="/Library/Nodel/nodel.jar"
+EXEC="/usr/bin/jsvc"
+CWD="/opt/nodel"
+JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
+CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
 PID=/var/run/jsvc.pid
@@ -72,7 +68,7 @@ while ps -p `cat $PID` > /dev/null; do sleep 1; done
 
 Set execute permissions:
 ```
-sudo chmod a+x /Library/Nodel/daemon.sh
+sudo chmod a+x /etc/init.d/nodel
 ```
 
 Create Plist file:
