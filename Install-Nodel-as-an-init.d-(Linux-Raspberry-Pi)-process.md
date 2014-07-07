@@ -24,7 +24,15 @@ sudo apt-get update && sudo apt-get install oracle-java7-jdk
 
 Repeat the test above to verify installation.
 
-Run on the console(for testing):
+Run on the console (for testing):
+```
+cd /opt/nodel
+sudo java -jar nodel.jar
+```
+
+After running this test, you should be able to view Nodel in a browser.
+
+Run on the console using jsvc (for testing):
 ```
 sudo /usr/bin/jsvc -server -home /usr/lib/jvm/jdk-7-oracle-armhf -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
 ```
