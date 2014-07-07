@@ -45,6 +45,7 @@ Create daemon startup script:
 ```
 sudo nano /etc/init.d/nodel 
 ```
+Copy and paste the following code into the editor
 ```
 #!/bin/sh
 
@@ -90,6 +91,8 @@ case "$1" in
 esac
 ```
 
+Press <ctrl>-<x> to exit and save the file
+
 Set execute permissions:
 ```
 sudo chmod a+x /etc/init.d/nodel
@@ -98,4 +101,9 @@ sudo chmod a+x /etc/init.d/nodel
 Add to startup
 ```
 sudo update-rc.d nodel defaults
-``
+```
+
+Reboot the Pi and Nodel should start automatically
+```
+sudo shutdown -r now
+```
