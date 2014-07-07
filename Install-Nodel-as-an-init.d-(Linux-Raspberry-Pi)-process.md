@@ -26,7 +26,7 @@ Repeat the test above to verify installation.
 
 Run on the console(for testing):
 ```
-sudo /usr/bin/jsvc -server -cwd /opt/nodel -home /usr/lib/jvm/jdk-7-oracle-armhf -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
+sudo /usr/bin/jsvc -server -home /usr/lib/jvm/jdk-7-oracle-armhf -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
 ```
 
 After running this test, you should be able to view Nodel in a browser.
