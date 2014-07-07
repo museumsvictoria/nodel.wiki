@@ -90,7 +90,7 @@ case "$1" in
 esac
 ```
 
-Press <ctrl>-<x> to exit and save the file
+Press ctrl-x to exit and save the file
 
 Set execute permissions:
 ```
