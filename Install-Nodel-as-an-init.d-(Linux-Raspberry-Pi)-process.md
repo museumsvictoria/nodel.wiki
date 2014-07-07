@@ -51,7 +51,6 @@ Copy and paste the following code into the editor
 
 # Setup variables
 EXEC="/usr/bin/jsvc"
-CWD="/opt/nodel"
 JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
 CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
@@ -59,11 +58,11 @@ USER=root
 PID="/var/run/nodel.pid"
 
 do_exec() {
-    $EXEC -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
+    $EXEC -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
 do_stop() {
-    $EXEC -stop -server -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
+    $EXEC -stop -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
 case "$1" in
