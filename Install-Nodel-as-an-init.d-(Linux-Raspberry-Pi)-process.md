@@ -76,6 +76,7 @@ case "$1" in
             ;;
     restart)
         if [ -f "$PID" ]; then
+            echo "Restarting Nodel"
             do_stop
             do_exec
         else
