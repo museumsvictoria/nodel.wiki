@@ -27,7 +27,7 @@ Repeat the test above to verify installation.
 Run on the console (for testing):
 ```
 cd /opt/nodel
-sudo java -cp /Library/Nodel/nodel.jar org.nodel.jyhost.Launch
+sudo java -cp nodel.jar org.nodel.jyhost.Launch
 ```
 
 After running this test, you should be able to view Nodel in a browser.
