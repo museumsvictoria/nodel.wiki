@@ -48,6 +48,8 @@ sudo nano /etc/init.d/nodel
 Copy and paste the following code into the editor
 ```
 #!/bin/sh
+#change to working directory
+cd /opt/nodel
 
 # Setup variables
 EXEC="/usr/bin/jsvc"
