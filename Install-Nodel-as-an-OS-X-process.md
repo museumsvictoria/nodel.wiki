@@ -1,4 +1,4 @@
-The latest Nodel JAR contains entry-points to allow use with JSVC.
+The [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
 
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```
