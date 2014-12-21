@@ -1,7 +1,7 @@
 The Nodel host can be installed as a service shown by example below.
 
 This uses `C:\MyXYZNodel` as the installation directory.
-* Download the latest release of Nodel (JAR file)
+* Download the [latest release of Nodel JAR](https://github.com/museumvictoria/nodel/releases)
 
 * Download the NT service wrapper files for Nodel (see the `nodel-windows\service` folder).
 
