@@ -6,7 +6,7 @@ sudo mkdir /Library/Nodel
 sudo cp nodelHost-<nodelversion>.jar /Library/Nodel/nodel.jar
 ```
 
-[Download JSVC](http://mirror.mel.bkb.net.au/pub/apache//commons/daemon/source/commons-daemon-1.0.15-src.tar.gz) from Apache, then extract the files
+[Download JSVC](http://mirror.rackcentral.com.au/apache//commons/daemon/binaries/commons-daemon-1.0.15-bin.tar.gz) from Apache, then extract the files
 
 ```
 tar -xvf commons-daemon-1.0.15-src.tar.gz
