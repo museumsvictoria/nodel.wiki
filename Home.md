@@ -4,4 +4,4 @@ Welcome to the Nodel wiki!
 
 [[Install Nodel as a Windows service]]
 
-[[Install Nodel as an init.d (Linux/Raspberry Pi) process]]
+[[Install Nodel as an init.d (Raspberry Pi) process]]
