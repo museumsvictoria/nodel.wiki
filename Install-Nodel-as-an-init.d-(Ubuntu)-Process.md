@@ -12,14 +12,16 @@ Install JSVC
 sudo apt-get install jsvc
 ```
 
-Test for installation of Java (comes with new Raspbian builds)
+Test for installation of Java
 ```
 java -version
 ```
 
 If you do not see the Java version number, install Java.
 ```
-sudo apt-get update && sudo apt-get install oracle-java7-jdk
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
 ```
 
 Repeat the test above to verify installation.
@@ -34,7 +36,7 @@ After running this test, you should be able to view Nodel in a browser.
 
 Run on the console using jsvc (for testing):
 ```
-sudo /usr/bin/jsvc -home /usr/lib/jvm/jdk-7-oracle-armhf -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
+sudo /usr/bin/jsvc -cwd /opt/nodel -home /usr/lib/jvm/java-8-oracle -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
 ```
 
 After running this test, you should be able to view Nodel in a browser.
@@ -53,18 +55,19 @@ cd /opt/nodel
 
 # Setup variables
 EXEC="/usr/bin/jsvc"
-JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
+JAVA_HOME="/usr/lib/jvm/java-8-oracle"
 CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
+CWD="/opt/nodel"
 PID="/var/run/nodel.pid"
 
 do_exec() {
-    $EXEC -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
+    $EXEC -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
 do_stop() {
-    $EXEC -stop -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
+    $EXEC -stop -cwd $CWD -home $JAVA_HOME -cp $CLASS_PATH -pidfile $PID $CLASS
 }
 
 case "$1" in
@@ -105,7 +108,7 @@ Add to startup
 sudo update-rc.d nodel defaults
 ```
 
-Reboot the Pi and Nodel should start automatically
+Reboot and Nodel should start automatically
 ```
 sudo shutdown -r now
 ```
