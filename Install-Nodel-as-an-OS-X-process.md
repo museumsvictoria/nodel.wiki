@@ -37,7 +37,10 @@ Java7
 sudo /Library/Nodel/jsvc -server -cwd /Library/Nodel -home /Library/Java/JavaVirtualMachines/jdk1.7.0_45.jdk/Contents/Home -pidfile /var/run/jsvc.pid -cp /Library/Nodel/nodel.jar org.nodel.nodelhost.Service
 ```
 
-After running this test, you should be able to view Nodel in a browser.
+After running this test, you should be able to view Nodel in a browser. (Default port is 8085)
+```
+http://<nodel_server_ip>:8085/
+```
 
 If the computer is multi-homed (has two or more active network interfaces) then you will need to create a bootstrap.json file before proceeding. Check _example_bootstrap.json for details.
 
