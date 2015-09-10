@@ -69,7 +69,7 @@ RemainAfterExit=yes
 
 [Install]
 WantedBy=multi-user.target
-After=network.target
+After=network-online.target
 ```
 
 Create executable script for the service
