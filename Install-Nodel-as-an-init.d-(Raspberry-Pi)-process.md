@@ -54,7 +54,7 @@ cd /opt/nodel
 # Setup variables
 EXEC="/usr/bin/jsvc"
 JAVA_HOME="/usr/lib/jvm/jdk-7-oracle-armhf"
-CLASS_PATH="/opt/nodel/nodel.jar":"/usr/share/java/commons-daemon.jar"
+CLASS_PATH="/opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
 PID="/var/run/nodel.pid"
