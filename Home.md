@@ -8,4 +8,6 @@ Welcome to the Nodel wiki!
 
 [[Install Nodel as an init.d (Ubuntu) process]]
 
+[[Install Nodel as a serviced (Ubuntu 15.04+) process]]
+
 [[Install Nodel on systemd (Arch Linux)]]
