@@ -78,7 +78,7 @@ Press ctrl-x to exit and save the file
 
 Add to startup
 ```
-systemctl enable nodel.service
+sudo systemctl enable nodel.service
 ```
 
 Reboot and Nodel should start automatically
