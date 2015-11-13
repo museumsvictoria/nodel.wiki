@@ -53,11 +53,11 @@ After=network.target
 
 [Service]
 Type=forking
-PIDFile=/var/run/nodel.pid
 Environment=JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
 
 ExecStart=/usr/bin/jsvc \
             -cp /usr/share/java/commons-daemon.jar:/opt/nodel/nodel.jar \
+            -cwd /opt/nodel \
             -user nodel \
             -java-home ${JAVA_HOME} \
             -pidfile /var/run/nodel.pid \
