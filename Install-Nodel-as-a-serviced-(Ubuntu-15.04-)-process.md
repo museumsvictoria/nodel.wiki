@@ -49,7 +49,7 @@ Copy and paste the following code into the editor
 ```
 [Unit]
 Description=Nodel
-After=network.target
+After=network-online.target
 
 [Service]
 Type=forking
