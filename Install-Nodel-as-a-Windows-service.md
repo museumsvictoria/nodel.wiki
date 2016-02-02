@@ -32,3 +32,5 @@ MyXYZnodelsvc.exe //IS --DisplayName "MyXYZ Nodel" --Startup auto --StartMode jv
 * `MyXYZnodelsvcw.exe` provides a convenient graphical user-interface to adjust some of the service arguments.
 
 * Apache Commons Daemon procrun full reference - <http://commons.apache.org/proper/commons-daemon/procrun.html>
+
+* For 64-bit systems ensure you're running an equivalent 64-bit Java Runtime Environment version. - <http://www.java.com/en/download/manual.jsp>
