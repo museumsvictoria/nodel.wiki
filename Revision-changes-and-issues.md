@@ -1,5 +1,5 @@
 # v2.1 #
-Notable features are listed below. Others might be listed in release and commit notes.
+Notable features are listed below. Release and commit notes may include other minor features.
 
 ## Features ##
 * server-side "PySP" files
@@ -11,7 +11,7 @@ Notable features are listed below. Others might be listed in release and commit 
 * intelligent pause/resume logging on low disk-space threshold
 * build system annotations (via /diagnostics)
 * latest updates to inline code editors and Javascript frameworks
-* [[cleaner action/signal presentation]]
+* [[cleaner action/signal presentation|Signals/event no longer directly executable from user-interface]]
 
 ## Changes in behaviour, issues and concerns ##
 * [[Signals/event no longer directly executable from user-interface]]
