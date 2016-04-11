@@ -34,3 +34,5 @@ MyXYZnodelsvc.exe //IS --DisplayName "MyXYZ Nodel" --Startup auto --StartMode jv
 * Apache Commons Daemon procrun full reference - <http://commons.apache.org/proper/commons-daemon/procrun.html>
 
 * For 64-bit systems ensure you're running an equivalent 64-bit Java Runtime Environment version. - <http://www.java.com/en/download/manual.jsp>
+
+* If the service isn't automatically loading on a reboot, enable one or two recovery attempts in the service properties.
