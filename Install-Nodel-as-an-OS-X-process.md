@@ -179,3 +179,8 @@ sudo launchctl load -w /Library/LaunchDaemons/org.apache.commons.jsvc.plist
 ```
 
 That's it your done! test if it survives a reboot and then buy yourself a beer.
+
+
+Final Thoughts:
+- Make sure you have the newest version of nodel.jar installed. Older versions do not always work and there was a bug in the release till june 2016.
+- OSX machines have no (WOL) Wake On LAN from S5 or OFF. So you may need to modify script.py to simply SLEEP the mac which is what i did (shutdown -s NOW). The stock shutdown command is meant for when you actually cut power to the mac (flag -u) but then you cant wake it up by WOL.
