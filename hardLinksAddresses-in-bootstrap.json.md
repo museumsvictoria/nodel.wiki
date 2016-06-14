@@ -1,6 +1,6 @@
-`hardLinksAddresses` can now be configured in the `bootstrap.json`. These are simply a list of host which to directly obtain discovery information from.
+`hardLinksAddresses` can now be configured in the `bootstrap.json`. These are simply a list of hosts which discovery information can be directly obtain from.
 
-Feature is present in release `nodelhost-dev-2.1.1-rev140.jar` and later (see releases section).
+The feature is present in release `nodelhost-dev-2.1.1-rev140.jar` and later (see releases section).
 
 `bootstrap.json` example:
 ```json
