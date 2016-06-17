@@ -11,14 +11,17 @@ Since v2.1, you might get messages like this generated in `/diagnostics` on star
 The Nodel host makes a best effort to spin up nodes in sequential order. This reduces the overhead in resources that are required when creating multiple (Jy)Python interpreter instances at once and results in a tidier, more predicable launch sequence.
 
 Note: spinning up a nodes involves:
+
 (sequentially)
-1) initialising an interpreter instance
-2) injecting the scripting toolkit
-3) parsing / executing the node's `script.py` file.
+
+1. initialising an interpreter instance
+2. injecting the scripting toolkit
+3. parsing / executing the node's `script.py` file.
 
 (in parallel)
-4) signal, event and parameter injection
-5) calling the node's `main()` function.
+
+4. signal, event and parameter injection
+5. calling the node's `main()` function.
 
 Should some nodes take longer than a few seconds to get to step (4), the Nodel host will push ahead and continue with the rest of the other outstanding nodes, always attempting to do things in sequence where possible. A warning will be generated indicating a node may be dead-locked. If the affected node eventually initialises, no more warnings will be shown. If the node remains dead-locked a warning message will continually be displayed and normally indicates an error in the scripting. Scripting timeout warnings actually apply to all subsequent scripting calls too:
 
