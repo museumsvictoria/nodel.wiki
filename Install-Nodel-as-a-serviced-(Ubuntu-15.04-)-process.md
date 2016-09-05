@@ -61,7 +61,7 @@ Group=www-data
 ExecStart=/usr/bin/jsvc \
             -cp /usr/share/java/commons-daemon.jar:/opt/nodel/nodel.jar \
             -cwd /opt/nodel \
-            -user root \
+            -user www-data \
             -java-home ${JAVA_HOME} \
             -pidfile /var/run/nodel.pid \
             -errfile SYSLOG \
