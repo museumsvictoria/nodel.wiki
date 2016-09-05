@@ -45,7 +45,7 @@ Create daemon startup script:
 ```
 sudo nano /lib/systemd/system/nodel.service 
 ```
-Copy and paste the following code into the editor. You may want to modify the 'User' and 'Group' parameters to run Nodel as a different user.
+Copy and paste the following code into the editor. You may want to modify the 'user' parameter to run Nodel as a different user (www-data by default).
 ```
 [Unit]
 Description=Nodel
@@ -56,8 +56,6 @@ Type=forking
 Environment=JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
 RestartSec=30
 Restart=on-failure
-User=www-data
-Group=www-data
 ExecStart=/usr/bin/jsvc \
             -cp /usr/share/java/commons-daemon.jar:/opt/nodel/nodel.jar \
             -cwd /opt/nodel \
