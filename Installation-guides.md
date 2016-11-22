@@ -4,7 +4,7 @@
 
 [[Install Nodel as an init.d (Raspberry Pi) process]]
 
-[[Install Nodel as an init.d (Ubuntu) process]]
+[[Install Nodel as an init.d (Ubuntu Pre 15.04) process]]
 
 [[Install Nodel as a serviced (Ubuntu 15.04+) process]]
 
