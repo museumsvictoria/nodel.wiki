@@ -6,6 +6,6 @@
 
 [[Install Nodel as an init.d (Ubuntu pre-15.04) process]]
 
-[[Install Nodel as a serviced (Ubuntu 15.04+) process]]
+[[Install Nodel as a serviced (Ubuntu post-15.04) process]]
 
 [[Install Nodel on systemd (Arch Linux)]]
