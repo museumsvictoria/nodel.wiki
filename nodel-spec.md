@@ -1,0 +1,42 @@
+## Discovery of nodes
+
+Client sends:
+```json
+{ "discovery": "*", "types": ["tcp", "http"] }
+```
+
+
+Client receives:
+```json
+{ "present": ["Node X", "Node Y", "Node Z"], 
+  "addresses": ["tcp://192.168.2.10:60223", "http://192.168.2.10:8085/nodes/%NODE%/"] }
+```
+
+# Connection
+
+Client creates TCP connection to `192.168.2.10:60223`.
+
+Client sends:
+```json
+{ "node": "Node X", 
+  "actions": [ "Action A", "Action B", "Action C" ],
+  "events": ["Event R", "Event S", "Event "T" ] }
+```
+
+Server replies:
+```json
+{ "node": "Node X", 
+  "actions": [ "Action A", "Action B", "Action C" ],
+  "events": ["Event R", "Event S", "Event "T" ] }
+```
+
+Client calls Action A:
+```json
+{ "node": "Node X", "action": "Action A", "arg": 0 }
+
+Clients waits for events...
+
+Server sends:
+```json
+{ "node": "Node X", "event": "Event R", "arg": true }
+{ "node": "Node X", "event": "Event S", "arg": [1, 2, 3] }
