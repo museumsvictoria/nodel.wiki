@@ -1,12 +1,13 @@
-## Discovery of nodes
+# Simple example
 
-Client sends:
+## Discovery
+
+Client multicasts:
 ```json
 { "discovery": "*", "types": ["tcp", "http"] }
 ```
 
-
-Client receives:
+Server replies (unicasts) back:
 ```json
 { "present": ["Node X", "Node Y", "Node Z"], 
   "addresses": ["tcp://192.168.2.10:60223", "http://192.168.2.10:8085/nodes/%NODE%/"] }
@@ -29,6 +30,8 @@ Server replies:
   "actions": [ "Action A", "Action B", "Action C" ],
   "events": ["Event R", "Event S", "Event "T" ] }
 ```
+
+## Operation
 
 Client calls Action A:
 ```json
