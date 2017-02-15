@@ -36,7 +36,7 @@ Server confirms with:
 Client calls Action A:
 ```json
 { "node": "Node X", "action": "Action A", "arg": 0 }
-
+```
 Clients waits for events...
 
 Server sends:
