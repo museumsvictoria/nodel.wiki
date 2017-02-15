@@ -21,14 +21,14 @@ Client sends:
 ```json
 { "node": "Node X", 
   "actions": [ "Action A", "Action B", "Action C" ],
-  "events": ["Event R", "Event S", "Event "T" ] }
+  "events": ["Event R", "Event S", "Event T" ] }
 ```
 
-Server replies:
+Server confirms with:
 ```json
 { "node": "Node X", 
   "actions": [ "Action A", "Action B", "Action C" ],
-  "events": ["Event R", "Event S", "Event "T" ] }
+  "events": ["Event R", "Event S", "Event T" ] }
 ```
 
 ## Operation
@@ -43,3 +43,4 @@ Server sends:
 ```json
 { "node": "Node X", "event": "Event R", "arg": true }
 { "node": "Node X", "event": "Event S", "arg": [1, 2, 3] }
+```
