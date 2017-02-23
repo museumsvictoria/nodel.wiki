@@ -1,29 +1,16 @@
-The Nodel host can be installed as a service shown by example below.
+Later release packages include a batch script (`install_as_service.bat`) to install the Windows service wrapper for Nodel.
 
-This uses `C:\MyXYZNodel` as the installation directory.
-* Download the [latest release of Nodel JAR](https://github.com/museumvictoria/nodel/releases)
+To use it, see `service` folder within the latest Nodel release package - see [releases](https://github.com/museumsvictoria/nodel/releases).
 
-* Download the NT service wrapper files for Nodel (see the [nodel-windows\service](https://github.com/museumvictoria/nodel/tree/master/nodel-windows/service) folder).
-
-* Copy all files into the `C:\MyXYZNodel` directory.
-
-* Retitle the `nodelsvc.exe` & `nodelsvcw.exe` (see note below) executable files into suitable short titles by changing the common prefix, e.g. `MyXYZNodelsvc.exe` & `MyXYZNodelsvcw.exe` respectively.
-
-* Rename the Nodel release JAR file to `nodel.jar`
-
-* Execute the following line:
-
-```bat
-MyXYZnodelsvc.exe //IS --DisplayName "MyXYZ Nodel" --Startup auto --StartMode jvm --StartClass org.nodel.nodelhost.Service --StartMethod start --StopMode jvm --StopClass org.nodel.nodelhost.Service --StopMethod stop --Classpath C:\MyXYZnodel\nodel.jar --JvmOptions=-XX:MaxPermSize=1024M
-```
-
-* Start the newly created service.
+Example usage:
+* Download ZIP package and extract into desired folder, e.g. `C:\NodelHost`
+* `C:\NodelHost` should contain:
+                 * `service` folder
+                 * `nodelhost-___-revXYZ.jar` file
+* launch `install_as_service.bat` from the `service` folder and follow steps on screen
+* browse http://localhost:8085
 
 ## Notes
-* `MyXYZnodelsvcw.exe` provides a convenient graphical user-interface to adjust some of the service arguments.
-
 * Apache Commons Daemon procrun full reference - <http://commons.apache.org/proper/commons-daemon/procrun.html>
-
-* For 64-bit systems ensure you're running an equivalent 64-bit Java Runtime Environment version. - <http://www.java.com/en/download/manual.jsp>
-
-* If the service isn't automatically loading on a reboot, enable one or two recovery attempts in the service properties.
+* For 64-bit systems, make sure you're running an equivalent 64-bit Java Runtime Environment version. - <http://www.java.com/en/download/manual.jsp>
+   * use `java -version -d64` to check
