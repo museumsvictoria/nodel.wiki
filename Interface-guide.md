@@ -1,5 +1,3 @@
-# Interface Guide
-
 ## Search
 
 The landing page for Nodel, by default hosted at `http://localhost:8085`
