@@ -1,0 +1,64 @@
+### Example 'ignore' files ###
+**.gitignore** file:
+```
+# typical large binaries
+*.jar
+*.zip
+*.exe
+*.7z
+
+ # source control or development tools related
+.hg
+.hgignore
+
+# Nodel Host dynamic files
+.lastHTTPPort
+_instance.lock
+_lastError.txt
+.version
+
+# Nodel Host embedded content
+webui_cache
+
+# Script metadata or example files
+*_example*
+*_backup*
+*_schema*
+
+# Script dynamic files
+*.class
+.nodel/
+```
+
+**.hgignore** file:
+```
+syntax: glob
+
+# typical large binaries
+*.jar
+*.exe
+*.zip
+*.7z
+
+ # other source control or development tools related
+.git
+.gitignore
+
+# Nodel Host dynamic files
+.lastHTTPPort
+_instance.lock
+_lastError.txt
+.version
+
+# Nodel Host embedded content
+webui_cache
+
+# Script metadata or example files
+*_backup*
+_*example*
+_*schema*
+
+# Script dynamic files
+*.class
+.nodel/
+```
