@@ -80,17 +80,20 @@ WantedBy=multi-user.target
 
 Press ctrl-x to exit and save the file
 
-* Create new directory for .pid 
+Create new directory for .pid 
+```
+sudo mkdir /var/run/nodel
+```
 
-`sudo mkdir /var/run/nodel`
+Set user permissions for new directory
+```
+sudo chown -R nodel.nodel /var/run/nodel
+```
 
-* Set user permissions for new directory
-
-`sudo chown -R user.usergroup /var/run/nodel`
-
-* Set user permissions for Nodel directory
-
-`sudo chown -R user.usergroup /opt/`
+Set user permissions for Nodel directory
+```
+sudo chown -R nodel.nodel /opt/nodel
+```
 
 Add to startup
 ```
