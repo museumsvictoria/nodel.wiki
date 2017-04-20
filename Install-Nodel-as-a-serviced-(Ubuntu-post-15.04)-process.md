@@ -46,11 +46,9 @@ Create daemon startup script:
 ```
 sudo nano /lib/systemd/system/nodel.service 
 ```
-Copy and paste the following code into the editor. You may want to modify the 'user' parameter to run Nodel as a different user (root by default).
+Copy and paste the following code into the editor. You may want to modify the 'user' parameter to run Nodel as a different user ('nodel' by default).
 
-As _root_ Nodel carries privileges to, for example, restart the system remotely. This also carries restrictions on the ability to externally access the associated directories.
-
-### Create service as root ###
+### Create service as user ###
 ```
 [Unit]
 Description=Nodel
@@ -64,9 +62,9 @@ Restart=on-failure
 ExecStart=/usr/bin/jsvc \
             -cp /usr/share/java/commons-daemon.jar:/opt/nodel/nodel.jar \
             -cwd /opt/nodel \
-            -user root \
+            -user nodel \
             -java-home ${JAVA_HOME} \
-            -pidfile /var/run/nodel.pid \
+            -pidfile /var/run/nodel/nodel.pid \
             -errfile SYSLOG \
             -outfile SYSLOG \
             org.nodel.nodelhost.Service
@@ -79,7 +77,9 @@ ExecStop=/usr/bin/jsvc \
 [Install]
 WantedBy=multi-user.target
 ```
-### Create service as user ###
+
+Press ctrl-x to exit and save the file
+
 * Create new directory for .pid 
 
 `sudo mkdir /var/run/nodel`
@@ -91,18 +91,6 @@ WantedBy=multi-user.target
 * Set user permissions for Nodel directory
 
 `sudo chown -R user.usergroup /opt/`
-
-* Edit _nodel.service_ to to reflect user and pidfile changes.
-
-`-user user \`
-
-`-pidfile /var/rur/nodel/nodel.pid \`
-
-
-***
-
-
-Press ctrl-x to exit and save the file
 
 Add to startup
 ```
