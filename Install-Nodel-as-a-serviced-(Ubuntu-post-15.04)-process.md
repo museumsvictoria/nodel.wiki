@@ -39,8 +39,7 @@ sudo /usr/bin/jsvc -cwd /opt/nodel -home  /usr/lib/jvm/java-1.8.0-openjdk-amd64 
 
 After running this test, you should be able to view Nodel in a browser.
 
-~~If the computer is multi-homed (has two or more active network interfaces) then you will need to create a bootstrap.json file before proceeding. Check _example_bootstrap.json for details.~~
-**NOTE:** fixed in new releases.
+**NOTE: fixed in new releases.** ~~If the computer is multi-homed (has two or more active network interfaces) then you will need to create a bootstrap.json file before proceeding. Check _example_bootstrap.json for details.~~
 
 Create daemon startup script:
 ```
