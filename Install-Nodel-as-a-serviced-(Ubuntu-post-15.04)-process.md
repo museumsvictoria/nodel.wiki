@@ -48,7 +48,6 @@ sudo nano /lib/systemd/system/nodel.service
 ```
 Copy and paste the following code into the editor. You may want to modify the 'user' parameter to run Nodel as a different user ('nodel' by default).
 
-### Create service as user ###
 ```
 [Unit]
 Description=Nodel
