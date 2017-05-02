@@ -1,5 +1,11 @@
 The [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
 
+There are two options to install Nodel. The first is to use this installer script, which also installs a basic node on the machine:
+
+https://gist.github.com/rhulse/d292fe7b349b9a49131d14d6961bd630
+
+Or you can do it manually:
+
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```
 sudo mkdir /opt/nodel
