@@ -1,3 +1,4 @@
+![Nodel](http://nodel.io/img/logo-nodel.png)
 ## Sections ##
 
 * [[Installation guides]]
