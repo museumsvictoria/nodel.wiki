@@ -64,6 +64,7 @@ Type=forking
 Environment=JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
 RestartSec=30
 Restart=on-failure
+User=nodel
 ExecStart=/usr/bin/jsvc \
             -cp /usr/share/java/commons-daemon.jar:/opt/nodel/nodel.jar \
             -cwd /opt/nodel \
