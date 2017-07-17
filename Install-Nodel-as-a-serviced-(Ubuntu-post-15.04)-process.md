@@ -76,7 +76,7 @@ ExecStart=/usr/bin/jsvc \
             org.nodel.nodelhost.Service
 
 ExecStop=/usr/bin/jsvc \
-            -pidfile /var/run/nodel.pid \
+            -pidfile /var/run/nodel/nodel.pid \
             -stop \
             org.nodel.nodelhost.Service
 
