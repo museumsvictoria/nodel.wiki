@@ -1,4 +1,4 @@
-**Please note: a bug in Ubuntu 16.04 kernel is affecting JSVC. [Details here](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1699772)**
+**Please note: a bug in Ubuntu 16.04 kernel is affecting JSVC (17/7/17). [Details here](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1699772)**
 
 The workaround is to use this extra flag in the JSVC configuration:
 `-Xss1280k`
