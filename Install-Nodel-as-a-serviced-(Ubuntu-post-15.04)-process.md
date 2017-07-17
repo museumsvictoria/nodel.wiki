@@ -1,3 +1,10 @@
+**Please note: a bug in Ubuntu 16.04 kernel is affecting JSVC. [Details here](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1699772)**
+
+The workaround is to use this extra flag in the JSVC configuration:
+`-Xss1280k`
+
+***
+
 The [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
 
 There are two options to install Nodel. The first is to use this installer script, which also installs a basic node on the machine:
