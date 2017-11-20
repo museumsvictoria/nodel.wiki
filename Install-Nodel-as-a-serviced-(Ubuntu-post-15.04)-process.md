@@ -93,14 +93,9 @@ WantedBy=multi-user.target
 
 Press ctrl-x to exit and save the file
 
-Create new directory for .pid 
+Configure Ubuntu to automatically create the folder for .pid on startup
 ```
-sudo mkdir /var/run/nodel
-```
-
-Set user permissions for new directory
-```
-sudo chown -R nodel.nodel /var/run/nodel
+sudo sh -c "echo 'd /var/run/nodel 0755 nodel nodel' > /usr/lib/tmpfiles.d/nodel.conf"
 ```
 
 Set user permissions for Nodel directory
