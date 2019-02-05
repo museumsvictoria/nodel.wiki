@@ -4,4 +4,5 @@
 * [[Installation guides]]
 * [[Interface guide]]
 * [[Museum and gallery implementation]]
+* [[Node Configuration Examples]]
 * [[Revision changes and issues]]
