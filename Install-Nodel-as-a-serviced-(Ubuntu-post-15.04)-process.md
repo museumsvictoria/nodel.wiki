@@ -55,6 +55,12 @@ After running this test, you should be able to view Nodel in a browser.
 ~~If the computer is multi-homed (has two or more active network interfaces) then you will need to create a bootstrap.json file before proceeding. Check _example_bootstrap.json for details.~~
 **NOTE: fixed in new releases.**
 
+
+Be sure to have a 'nodel' user with network access
+```
+sudo useradd -G netdev nodel
+```
+
 Create daemon startup script:
 ```
 sudo nano /lib/systemd/system/nodel.service 
