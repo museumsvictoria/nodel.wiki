@@ -58,7 +58,7 @@ After running this test, you should be able to view Nodel in a browser.
 
 Be sure to have a 'nodel' user with network access
 ```
-sudo useradd -G netdev nodel
+sudo useradd -G netdev,audio,pulse,pulse-access -m nodel
 ```
 
 Create daemon startup script:
