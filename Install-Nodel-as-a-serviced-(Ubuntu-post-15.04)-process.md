@@ -58,7 +58,7 @@ After running this test, you should be able to view Nodel in a browser.
 
 Be sure to have a 'nodel' user with a home directory (for pulseaudio to work), network access and audio controls
 ```
-sudo useradd -G netdev,audio,pulse,pulse-access -m nodel
+sudo useradd -G netdev,audio,pulse,pulse-access -m -s /bin/bash nodel
 ```
 
 Create daemon startup script:
