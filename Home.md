@@ -6,3 +6,7 @@
 * [[Museum and gallery implementation]]
 * [[Node Configuration Examples]]
 * [[Revision changes and issues]]
+
+***
+
+* [Nodel at ACMI: Basic Concepts](http://dalegi.com/2019/02/25/nodel-at-acmi-basic-concepts/)
