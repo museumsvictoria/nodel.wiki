@@ -21,6 +21,8 @@ MyXYZnodelsvc.exe //IS --DisplayName "MyXYZ Nodel" --Startup auto --StartMode jv
 * _For 64-bit systems running Java 7 or below add this flag_ `--JvmOptions=-XX:MaxPermSize=1024M`
 
 #### References
-* Apache Commons Daemon procrun full reference - <http://commons.apache.org/proper/commons-daemon/procrun.html>
-* For 64-bit systems, make sure you're running an equivalent 64-bit Java Runtime Environment version. - <http://www.java.com/en/download/manual.jsp>
-   * use `java -version -d64` to check
+* Apache Commons Daemon procrun full reference.
+  - <http://commons.apache.org/proper/commons-daemon/procrun.html>
+* For 64-bit systems, make sure you're running an equivalent 64-bit Java Runtime Environment version. Use `java -version -d64` to check.
+  - <https://adoptopenjdk.net/> 
+  - <http://www.java.com/en/download/manual.jsp>
