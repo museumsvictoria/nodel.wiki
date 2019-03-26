@@ -1,5 +1,17 @@
 The [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
 
+There are two options to install Nodel. The first is to use this installer script, which also installs a basic node on the machine:
+
+[https://gist.github.com/scroix/e820d66410e078f59d7757ddc6200835](https://gist.github.com/scroix/e820d66410e078f59d7757ddc6200835)
+
+This is a modification of a [script](https://gist.github.com/rhulse/d292fe7b349b9a49131d14d6961bd630) developed by Richard Hulse of the Museum of New Zealand Te Papa Tongarewa for Ubuntu 16.04.
+
+If you're on a network with a proxy, you'll want to do two things before you run the script.
+- (1) Add `http_proxy=http://host:_port` and `https_proxy=https://host:port` to your ~/.bashrc profile
+- (2) `Defaults env_keep = "http_proxy https_proxy"` added to /etc/sudoers with visudo
+
+Otherwise you can do it manually:
+
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```
 sudo mkdir /opt/nodel
