@@ -40,7 +40,10 @@ Client calls Action A:
 Clients waits for events...
 
 Server sends:
-```json
+```
 { "node": "Node X", "event": "Event R", "arg": true }
 { "node": "Node X", "event": "Event S", "arg": [1, 2, 3] }
 ```
+
+# Names
+See https://github.com/museumsvictoria/nodel/wiki/Simple-names
