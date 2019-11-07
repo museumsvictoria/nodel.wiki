@@ -37,6 +37,11 @@ sudo apt-get install openjdk-8-jre-headless
 
 Repeat the test above to verify installation.
 
+If required, change the default Java version to 8.
+```
+sudo update-alternatives --config java
+```
+
 Run on the console (for testing):
 ```
 cd /opt/nodel
