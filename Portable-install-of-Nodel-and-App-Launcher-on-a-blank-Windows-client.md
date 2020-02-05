@@ -3,15 +3,14 @@ _Documentation in progress..._
 ## STEP 1 - NAME YOUR COMPUTER
 * use a sensible naming convention
 
-## STEP 2 - GET A COPY OF BOOTSTRAPPER
-Pick from one of three convenient ways, including:
-* copy the batch file using standard Windows Explorer² methods remembering to Unblock any security restrictions OR
+## STEP 2 - GET A COPY OF THE BOOTSTRAPPER
+Pick from one of three convenient ways:
+* copy the batch file using standard Windows Explorer² methods remembering to **Unblock** if necessary (right-click & see **Properties**) OR
 * use `notepad.exe`, copy-n-paste text and create `nodel-init-bootstrap.bat` OR
 * downloaded via browser, e.g. `http://NODEL_SERVER:8088/nodes/landing/nodel-init-bootstrap.bat` 
 
 **NOTE:** 
 * Place the batch file in intended Nodel home directory, e.g. `C:\Nodel\nodel-init-bootstrap.bat` might be standard
-* **Unblock** if necessary (right-click & see **Properties**)
 
 ## STEP 3 - LAUNCH
 * double-click batch file OR run from command prompt
