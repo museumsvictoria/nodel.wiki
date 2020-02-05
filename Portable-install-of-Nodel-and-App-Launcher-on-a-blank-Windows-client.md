@@ -22,10 +22,11 @@ Pick from one of three convenient ways, including:
 ---
 
 ## Benefits
-1) Centralised custom installation
-2) Centralised hosting of any binary dependencies (Internet not required)
-3) Version management (effectively auto-update)
-4) Highly customisable
+1) Fast, low impact, portable installer
+2) Centralised custom installation
+3) Centralised hosting of any binary dependencies (Internet not required)
+4) Version management (effectively auto-update)
+5) Highly customisable
 
 ## Assumptions
 Blank Windows 10 Installation, nothing else.
