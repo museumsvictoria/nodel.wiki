@@ -22,7 +22,7 @@ Pick from one of three convenient ways, including:
 ---
 
 ## Benefits
-1) Fast, low impact, portable installer
+1) Fast, low impact, portable installer with useful feedback
 2) Centralised custom installation
 3) Centralised hosting of any binary dependencies (Internet not required)
 4) Version management (effectively auto-update)
