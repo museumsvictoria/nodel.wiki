@@ -1,4 +1,4 @@
-The [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
+Get the [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases) contains entry-points to allow use with JSVC.
 
 First, download the latest version of the 
 [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!)
