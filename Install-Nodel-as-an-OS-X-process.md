@@ -53,7 +53,12 @@ Compile JSVC (or use pre-compiled binary)
 ```sh
 cd commons-daemon-1.0.15-src/src/native/unix
 ./configure --with-java=/System/Library/Frameworks/JavaVM.framework
-make
+```
+or, if you've used openJDK:
+```./configure --with-java=/Library/Java/JavaVirtualMachines/jdk-11.0.2.jdk/Contents/Home/```
+```
+then:
+```make
 sudo cp jsvc /Library/Nodel
 ```
 *NOTE* when running ./configure you are prompted to download the compiler required. An apple GUI dialog comes up and super helpfully installs it for you. Then simply rerun the ./configure command and make and the jsvc binary should be generated.
@@ -88,6 +93,10 @@ sudo /Library/Nodel/jsvc -server -cwd /Library/Nodel -home /Library/Java/JavaVir
 Java8
 ```sh
 sudo /Library/Nodel/jsvc -server -cwd /Library/Nodel -home /Library/Java/JavaVirtualMachines/jdk1.8.0_73.jdk/Contents/Home -pidfile /var/run/jsvc.pid -cp /Library/Nodel/nodel.jar org.nodel.nodelhost.Service
+```
+openJDK
+```sh
+sudo /Library/Nodel/jsvc -server -cwd /Library/Nodel/ -home /Library/Java/JavaVirtualMachines/jdk-11.0.2.jdk/Contents/Home/ -pidfile /var/run/jsvc.pid -cp /Library/Nodel/nodel.jar org.nodel.nodelhost.Service
 ```
 *NOTE* edit java version above based on your particular release and what is installed under "javavirtualmachines" directory
 
