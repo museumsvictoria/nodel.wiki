@@ -25,7 +25,11 @@ sudo mkdir /Library/Nodel
 sudo cp nodelHost-<nodelversion>.jar /Library/Nodel/nodel.jar
 ```
 
-[Download JSVC Source](https://commons.apache.org/proper/commons-daemon/download_daemon.cgi) from Apache, then extract the files
+[Download JSVC Source](https://commons.apache.org/proper/commons-daemon/download_daemon.cgi) and its associated sha512 hash from Apache, check the hash:
+
+`shasum -a512 -c commons-daemon-1.2.2-src.tar.gz.sha512`
+
+If it results in `commons-daemon-1.2.2-src.tar.gz: OK` then extract the files:
 
 ```sh
 tar -xvf commons-daemon-1.0.15-src.tar.gz
