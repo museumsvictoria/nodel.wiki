@@ -158,7 +158,9 @@ CWD="/Library/Nodel"
 # Java 7
 # JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.7.0_45.jdk/Contents/Home"
 # JAVA 8
-JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_73.jdk/Contents/Home"
+#JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk1.8.0_73.jdk/Contents/Home"
+#openJDK 11
+JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk-11.0.2.jdk/Contents/Home/"
 CLASS_PATH="/Library/Nodel/nodel.jar"
 CLASS=org.nodel.nodelhost.Service
 USER=root
