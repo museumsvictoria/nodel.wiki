@@ -2,13 +2,21 @@ Get the [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases). It
 
 First, download the latest version of the 
 [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!), or [openJDK](https://jdk.java.net/archive/). It is good practice to compare the checksum against your download.
+
 ```cd ~/Downloads```
+
 we will use the sha256 provided on the website to compare. Copy the text and use this command to compare your download 
+
 `shasum -a 256 -c <<< '(hashToCompare) [mode character](filepath)'` 
+
 in my case this is:
+
 `shasum -a 256 -c <<< 'f365750d4be6111be8a62feda24e265d97536712bc51783162982b8ad96a70ee *openjdk-11.0.2_osx-x64_bin.tar.gz'`
+
 and results in:
+
 `openjdk-11.0.2_osx-x64_bin.tar.gz: OK`
+
 This file is safe to use.
 
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
@@ -17,7 +25,7 @@ sudo mkdir /Library/Nodel
 sudo cp nodelHost-<nodelversion>.jar /Library/Nodel/nodel.jar
 ```
 
-[Download JSVC](https://commons.apache.org/proper/commons-daemon/download_daemon.cgi) from Apache, then extract the files
+[Download JSVC Source](https://commons.apache.org/proper/commons-daemon/download_daemon.cgi) from Apache, then extract the files
 
 ```sh
 tar -xvf commons-daemon-1.0.15-src.tar.gz
