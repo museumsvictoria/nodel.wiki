@@ -56,7 +56,7 @@ cd commons-daemon-1.0.15-src/src/native/unix
 ```
 or, if you've used openJDK:
 ```./configure --with-java=/Library/Java/JavaVirtualMachines/jdk-11.0.2.jdk/Contents/Home/```
-```
+
 then:
 ```make
 sudo cp jsvc /Library/Nodel
