@@ -1,7 +1,15 @@
 Get the [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases). It contains entry-points to allow use with JSVC.
 
 First, download the latest version of the 
-[Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!), or [openJDK](https://jdk.java.net/archive/) 
+[Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!), or [openJDK](https://jdk.java.net/archive/). It is good practice to compare the checksum against your download.
+```cd ~/Downloads```
+we will use the sha256 provided on the website to compare. Copy the text and use this command to compare your download 
+`shasum -a 256 -c <<< '(hashToCompare) [mode character](filepath)'` 
+in my case this is:
+`shasum -a 256 -c <<< 'f365750d4be6111be8a62feda24e265d97536712bc51783162982b8ad96a70ee *openjdk-11.0.2_osx-x64_bin.tar.gz'`
+and results in:
+`openjdk-11.0.2_osx-x64_bin.tar.gz: OK`
+This file is safe to use.
 
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```sh
