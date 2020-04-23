@@ -1,7 +1,7 @@
 Get the [latest Nodel JAR](https://github.com/museumvictoria/nodel/releases). It contains entry-points to allow use with JSVC.
 
 First, download the latest version of the 
-[Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!)
+[Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (not JRE!), or [openJDK](https://jdk.java.net/archive/) 
 
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```sh
