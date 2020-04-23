@@ -11,13 +11,18 @@ we will use the sha256 provided on the website to compare. Copy the text and use
 
 in my case this is:
 
-`shasum -a 256 -c <<< 'f365750d4be6111be8a62feda24e265d97536712bc51783162982b8ad96a70ee *openjdk-11.0.2_osx-x64_bin.tar.gz'`
+```shasum -a 256 -c <<< 'f365750d4be6111be8a62feda24e265d97536712bc51783162982b8ad96a70ee *openjdk-11.0.2_osx-x64_bin.tar.gz'```
 
 and results in:
 
 `openjdk-11.0.2_osx-x64_bin.tar.gz: OK`
 
 This file is safe to use.
+Extract the files:
+
+```tar -xvf openjdk-11.0.2_osx-x64_bin.tar.gz```
+and move the resultant folder to your JVM folder:
+```sudo mv jdk-11.0.2.jdk/ /Library/Java/JavaVirtualMachines/```
 
 Copy Nodel files into place. Replace <nodelversion> with your nodel version.
 ```sh
