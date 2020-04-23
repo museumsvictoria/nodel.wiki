@@ -58,7 +58,8 @@ or, if you've used openJDK:
 ```./configure --with-java=/Library/Java/JavaVirtualMachines/jdk-11.0.2.jdk/Contents/Home/```
 
 then:
-```make
+```sh
+make
 sudo cp jsvc /Library/Nodel
 ```
 *NOTE* when running ./configure you are prompted to download the compiler required. An apple GUI dialog comes up and super helpfully installs it for you. Then simply rerun the ./configure command and make and the jsvc binary should be generated.
@@ -83,7 +84,7 @@ After running the above, the below commands should work.
 
 Run on the console(for testing):
 Java 6
-```
+```sh
 sudo /Library/Nodel/jsvc -server -cwd /Library/Nodel -home /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home -pidfile /var/run/jsvc.pid -cp /Library/Nodel/nodel.jar org.nodel.nodelhost.Service
 ```
 Java7
