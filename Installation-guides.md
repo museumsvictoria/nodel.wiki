@@ -1,4 +1,4 @@
-[[Install Nodel as an OS X process]]
+[[Install Nodel as a macOS (OSX) process]]
 
 [[Install Nodel as a Windows service]]
 
