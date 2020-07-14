@@ -44,14 +44,14 @@ sudo cp nodelHost-<nodelversion>.jar /Library/Nodel/nodel.jar
 If it results in `commons-daemon-1.2.2-src.tar.gz: OK` then extract the files:
 
 ```sh
-tar -xvf commons-daemon-1.0.15-src.tar.gz
+tar -xvf commons-daemon-1.2.2-src.tar.gz
 ```
 If Java 7 is in use, at the time of writing, [two files require patching](https://issues.apache.org/jira/browse/DAEMON-281) before jsvc is compiled.
 
 Compile JSVC (or use pre-compiled binary)
 *[Apple Developer Tools required](https://developer.apple.com/xcode/), with [command-line tools enabled](http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools)*
 ```sh
-cd commons-daemon-1.0.15-src/src/native/unix
+cd commons-daemon-1.2.2-src/src/native/unix
 ./configure --with-java=/System/Library/Frameworks/JavaVM.framework
 ```
 or, if you've used openJDK:
