@@ -2,7 +2,7 @@
 * use a sensible naming convention
 
 ## STEP 2 - GET A COPY OF THE BOOTSTRAPPER
-_A working `nodel-init-bootstrap.bat` online version can be used from [here](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d) for convenience but it is strongly recommended you host your own "on-prem" landing content (info further below)._
+_A working `nodel-init-bootstrap.bat` online version (and online dependencies) can be used from [here](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d) for convenience but it is strongly recommended you host your own "on-prem" landing content (info further below)._
  
 Pick from one of three convenient ways:
 * use `notepad.exe`, copy-n-paste text and create `nodel-init-bootstrap.bat` OR
@@ -55,13 +55,6 @@ Convenience, portability, simplicity of operation and understandability.
 
 
 ------
-
-# Live Online Landing Host
-   * Find `nodel-init-bootstrap.bat` in this [gist](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d)
-   * Maintained by [@justparking](http://github.com/justparking) 
-   * **Subject to change!** 
-   * You might prefer your own "on-prem" content (see below)
-
 # Example "on-prem" Landing node content:
 _Adjust top constant(s) to suit_
 * For example `landing-host/nodes/Landing/content` should host:
