@@ -1,3 +1,6 @@
+
+[[Portable install of Nodel and App Launcher on a blank Windows client]]
+
 [[Install Nodel as a macOS (OSX) process]]
 
 [[Install Nodel as a Windows service]]
