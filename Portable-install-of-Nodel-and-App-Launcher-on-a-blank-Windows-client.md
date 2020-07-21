@@ -2,7 +2,7 @@
 * use a sensible naming convention
 
 ## STEP 2 - GET A COPY OF THE BOOTSTRAPPER
-_A working `nodel-init-bootstrap.bat` online version (and online dependencies) can be used from [here](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d) for convenience but it is strongly recommended you host your own "on-prem" landing content (info further below)._
+_A working `nodel-init-bootstrap.bat` online version (supporting online dependencies) can be used from [here](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d) for convenience but it is strongly recommended you host your own "on-prem" landing content (info further below)._
  
 Pick from one of three convenient ways:
 * use `notepad.exe`, copy-n-paste text and create `nodel-init-bootstrap.bat` OR
