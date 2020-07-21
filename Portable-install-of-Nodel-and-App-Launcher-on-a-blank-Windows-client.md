@@ -7,10 +7,11 @@ _Documentation in progress..._
 Pick from one of three convenient ways:
 * copy the batch file using standard Windows Explorer² methods remembering to **Unblock** if necessary (right-click & see **Properties**) OR
 * use `notepad.exe`, copy-n-paste text and create `nodel-init-bootstrap.bat` OR
-* downloaded via browser, e.g. `http://NODEL_SERVER:8088/nodes/landing/nodel-init-bootstrap.bat` 
+* downloaded via browser, e.g. `http://NODEL_SERVER:8088/nodes/landing/nodel-init-bootstrap.bat`
 
-**NOTE:** 
+**NOTE:**
 * Place the batch file in intended Nodel home directory, e.g. `C:\Nodel\nodel-init-bootstrap.bat` might be standard
+* A Live Online Landing Host is available, see section below
 
 ## STEP 3 - LAUNCH
 * double-click batch file OR run from command prompt
