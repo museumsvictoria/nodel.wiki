@@ -36,7 +36,7 @@ Blank Windows 10 Installation, nothing else.
 2. downloads¹ any targeted Nodel version
 3. downloads¹ any other any targeted dependencies
 4. Windows PC node created and intelligently named e.g. **MM-2-07 - Windows PC (Intel Core i7-7700HQ CPU 2.80GHz by GIGABYTE)**
-5. Application Launcher node created and intelligently named with ProcessSandbox 
+5. Application Launcher node created and intelligently named
 6. Launch shortcut added to **Start Menu/Startup**
 7. Explorer Shell swapped (using `WINLOGON/Shell` registry)
 8. other steps can be easily added
@@ -55,7 +55,14 @@ Convenience, portability, simplicity of operation and understandability.
 
 
 ------
-# Example Landing node content
+
+# Live Online Landing Host
+   * Find `nodel-init-bootstrap.bat` in this [gist](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d)
+   * Maintained by [@justparking](http://github.com/justparking) 
+   * **Subject to change!** 
+   * You might prefer your own "on-prem" content (see below)
+
+# Example "on-prem" Landing node content:
 _Adjust top constant(s) to suit_
 * For example `landing-host/nodes/Landing/content` should host:
    * `nodel-init-bootstrap.bat` - see below
@@ -187,17 +194,14 @@ namespace NodelInit
         string INSTALL_JDK = ".\\bin\\jdk8u232-b09";
         string JAVA_EXE_PATH; // init in Launch
         
-        string DOWNLOADPREFIX_PROCSANDBOX = INSTALLDOWNLOAD_PREFIX; // "https://github.com/museumsvictoria/nodel/releases/download/v2.1.1-release391/";
-        string DOWNLOADNAME_PROCSANDBOX = "ProcessSandbox.exe";
-
-        string DOWNLOADPREFIX_NODELJAR = INSTALLDOWNLOAD_PREFIX; // "https://github.com/museumsvictoria/nodel/releases/download/v2.2.1.394-dev/";
-        string DOWNLOADNAME_NODELJAR = "nodelhost-dev-2.2.1-rev398.jar";
+        string DOWNLOADPREFIX_NODELJAR = INSTALLDOWNLOAD_PREFIX; // "https://github.com/museumsvictoria/nodel/releases/download/v2.2.1.425/";
+        string DOWNLOADNAME_NODELJAR = "nodelhost-dev-2.2.1-rev425.jar";
         string INSTALL_NODELJAR = ".\\bin";
 
-        string DOWNLOAD_COMPUTER_RECIPE_RAW = "http://172.16.80.27:8088/nodes/Landing/ComputerControllerRecipe.py";
-        string DOWNLOAD_COMPUTER_CONTROLLER_RAW = "http://172.16.80.27:8088/nodes/Landing/ComputerController.cs";
+        string DOWNLOAD_COMPUTER_RECIPE_RAW = INSTALLDOWNLOAD_PREFIX + "ComputerControllerRecipe.py";
+        string DOWNLOAD_COMPUTER_CONTROLLER_RAW = INSTALLDOWNLOAD_PREFIX + "ComputerController.cs";
         
-        string DOWNLOAD_APP_RECIPE_RAW = "http://172.16.80.27:8088/nodes/Landing/AppLauncherRecipe.py";
+        string DOWNLOAD_APP_RECIPE_RAW = INSTALLDOWNLOAD_PREFIX + "AppLauncherRecipe.py";
 
         string DOWNLOAD_FOLDER = "downloads";
 
@@ -269,15 +273,6 @@ namespace NodelInit
             if (!File.Exists(installJarPath))
             {
                 File.Copy(nodelJarFilepath, installJarPath);
-            }
-
-            // Download process sandbox
-            string procSandboxFilepath = GetOrDownloadURL(DOWNLOADPREFIX_PROCSANDBOX + DOWNLOADNAME_PROCSANDBOX, filename: DOWNLOADNAME_PROCSANDBOX);
-            // ... copy JAR
-            string installProcSandboxFilepath = Path.Combine(".", DOWNLOADNAME_PROCSANDBOX);
-            if (!File.Exists(installProcSandboxFilepath))
-            {
-                File.Copy(procSandboxFilepath, installProcSandboxFilepath);
             }
 
             // Update autolaunch shortcut in Start Menu/StartUp
