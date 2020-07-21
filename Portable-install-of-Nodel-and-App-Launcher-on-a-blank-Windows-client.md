@@ -294,8 +294,8 @@ namespace NodelInit
             }
 
             // create a computer node if necessary
-            string computerNodeName = string.Format("{0} - Windows PC ({1} by {2})", Environment.MachineName, GetProcessorName(), GetManufacturer())
-                .Replace("(TM)", "").Replace("(R)", "").Replace("@", "").Replace("Inc.", "").Replace("  ", " ");
+            // (later versions of Nodel allow name templating)
+            string computerNodeName = "$HOSTNAME - Windows PC ($CPUName $MaxClockSpeed $Model by $Manufacturer)";
 
             string computeNodePath = Path.Combine(string.Format(".\\nodes\\{0}", computerNodeName));
 
@@ -309,7 +309,7 @@ namespace NodelInit
             }
 
             // create application node if necessary
-            string appLauncherNodeName = string.Format("{0} - App Launcher", Environment.MachineName);
+            string appLauncherNodeName = "$HOSTNAME - App Launcher";
             string appLauncherNodePath = Path.Combine(string.Format(".\\nodes\\{0}", appLauncherNodeName));
             if (!Directory.Exists(appLauncherNodePath))
             {
