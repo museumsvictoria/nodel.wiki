@@ -1,17 +1,16 @@
-_Documentation in progress..._
-
 ## STEP 1 - NAME YOUR COMPUTER
 * use a sensible naming convention
 
 ## STEP 2 - GET A COPY OF THE BOOTSTRAPPER
+_A working `nodel-init-bootstrap.bat` online version can be used from [here](https://gist.github.com/justparking/a2e7b7e39160897d135e45e0f95b867d) for convenience but it is strongly recommended you host your own "on-prem" landing content (info further below)._
+ 
 Pick from one of three convenient ways:
-* copy the batch file using standard Windows Explorer² methods remembering to **Unblock** if necessary (right-click & see **Properties**) OR
 * use `notepad.exe`, copy-n-paste text and create `nodel-init-bootstrap.bat` OR
-* downloaded via browser, e.g. `http://NODEL_SERVER:8088/nodes/landing/nodel-init-bootstrap.bat`
+* copy the batch file using standard Windows Explorer² methods remembering to **Unblock** if necessary (right-click & see **Properties**) OR
+* launch via network share or downloaded and launch via browser, e.g. `http://NODEL_SERVER:8088/nodes/landing/nodel-init-bootstrap.bat`
 
 **NOTE:**
 * Place the batch file in intended Nodel home directory, e.g. `C:\Nodel\nodel-init-bootstrap.bat` might be standard
-* A Live Online Landing Host is available, see section below
 
 ## STEP 3 - LAUNCH
 * double-click batch file OR run from command prompt
