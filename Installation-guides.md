@@ -12,3 +12,5 @@
 [[Install Nodel as a serviced (Ubuntu post-15.04) process]]
 
 [[Install Nodel on systemd (Arch Linux)]]
+
+[[Install Nodel as a serviced process on Armbian Buster]]
