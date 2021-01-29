@@ -36,26 +36,11 @@ sudo java -jar nodel.jar
 
 After running this test, you should be able to view Nodel in a browser.
 
-Run on the console using jsvc (for testing):
-```
-sudo /usr/bin/jsvc -cwd /opt/nodel -home  /usr/lib/jvm/java-1.8.0-openjdk-amd64 -pidfile /var/run/jsvc.pid -cp /opt/nodel/nodel.jar:/usr/share/java/commons-daemon.jar org.nodel.nodelhost.Service
-```
-
-After running this test, you should be able to view Nodel in a browser.
-
-~~If the computer is multi-homed (has two or more active network interfaces) then you will need to create a bootstrap.json file before proceeding. Check _example_bootstrap.json for details.~~
-**NOTE: fixed in new releases.**
-
-
-Be sure to have a 'nodel' user with a home directory (for pulseaudio to work), network access and audio controls
-```
-sudo useradd -G netdev,audio,pulse,pulse-access -m -s /bin/bash nodel
-```
-
 Create daemon startup script:
 ```
 sudo nano /lib/systemd/system/nodel.service 
 ```
+
 Copy and paste the following code into the editor. You may want to modify the 'user' parameter to run Nodel as a different user ('nodel' by default).
 
 ```
@@ -65,7 +50,7 @@ After=network-online.target
 
 [Service]
 Type=forking
-Environment=JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
+Environment=JAVA_HOME=/usr/lib/jvm/adoptopenjdk-8-hotspot-jre-arm64
 RestartSec=30
 Restart=on-failure
 User=nodel
@@ -90,7 +75,7 @@ WantedBy=multi-user.target
 
 Press ctrl-x to exit and save the file
 
-Configure Ubuntu to automatically create the folder for .pid on startup
+Configure Armbian to automatically create the folder for .pid on startup
 ```
 sudo sh -c "echo 'd /var/run/nodel 0755 nodel nodel' > /usr/lib/tmpfiles.d/nodel.conf"
 ```
