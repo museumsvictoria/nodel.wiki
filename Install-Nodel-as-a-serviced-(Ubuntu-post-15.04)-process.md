@@ -61,8 +61,11 @@ After running this test, you should be able to view Nodel in a browser.
 **NOTE: fixed in new releases.**
 
 
-Be sure to have a 'nodel' user with a home directory (for pulseaudio to work), network access and audio controls
+Be sure to have a 'nodel' user with a home directory (for pulseaudio to work), network access and audio controls. Optionally adding to the _sudo_ group to grant administrative privilieges, which is required for some functionality.
+
 ```
+sudo adduser nodel
+sudo usermod -aG sudo nodel
 sudo useradd -G netdev,audio,pulse,pulse-access -m -s /bin/bash nodel
 ```
 
