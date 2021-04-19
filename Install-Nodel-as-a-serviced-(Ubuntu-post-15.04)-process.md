@@ -19,12 +19,6 @@ sudo mkdir /opt/nodel
 sudo cp nodelHost-<nodelversion>.jar /opt/nodel/nodel.jar
 ```
 
-Install JSVC
-
-```
-sudo apt-get install jsvc
-```
-
 Test for installation of Java
 ```
 java -version
@@ -49,6 +43,12 @@ sudo java -jar nodel.jar
 ```
 
 After running this test, you should be able to view Nodel in a browser.
+
+Install JSVC
+
+```
+sudo apt-get install jsvc
+```
 
 Run on the console using jsvc (for testing):
 ```
