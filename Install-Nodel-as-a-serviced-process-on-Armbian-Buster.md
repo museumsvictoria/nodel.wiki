@@ -94,3 +94,13 @@ Reboot and Nodel should start automatically
 ```
 sudo shutdown -r now
 ```
+
+## Tidy ##
+Disable some headers by editing this file:
+```
+sudo nano /etc/default/armbian-motd
+```
+Edit this line:
+```
+MOTD_DISABLE="header config sysinfo tips"
+```
