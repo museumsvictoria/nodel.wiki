@@ -41,6 +41,3 @@
 * [Basic Concepts](http://dalegi.com/2019/02/25/nodel-at-acmi-basic-concepts/)
 * [Implementing a Simple Nodel System](http://dalegi.com/2019/03/01/nodel-at-acmi-part-2-implementing-a-simple-nodel-system/)
 * [Nodel System Design](http://dalegi.com/2019/03/28/nodel-at-acmi-part-3-nodel-system-design/)
-
-#### Whitepaper
-* [Nodel: A digital media control system for museums and galleries (2014)](https://raw.githubusercontent.com/museumvictoria/nodel/gh-pages/docs/White_Paper-Nodel.pdf)
