@@ -1,5 +1,12 @@
 - [Home](https://github.com/museumsvictoria/nodel/wiki)
-- [Installation Guides](Installation-guides)
+- **Installation**
+  - [Windows Service](Install-Nodel-as-a-Windows-service)
+  - [Windows Portable](Portable-install-of-Nodel-and-App-Launcher-on-a-blank-Windows-client)
+  - [macOS](https://github.com/museumsvictoria/nodel/wiki/Install-Nodel-as-a-macOS-%28OSX%29-process)
+  - [Arch Linux](https://github.com/museumsvictoria/nodel/wiki/Install-Nodel-on-systemd-%28Arch-Linux%29)
+  - [Armbian Buster](https://github.com/museumsvictoria/nodel/wiki/Install-Nodel-as-a-serviced-process-on-Armbian-Buster)
+  - [Raspbian](https://github.com/museumsvictoria/nodel/wiki/Install-Nodel-as-an-init.d-%28Raspberry-Pi%29-process)
+  - [Ubuntu](https://github.com/museumsvictoria/nodel/wiki/Install-Nodel-as-an-init.d-%28Ubuntu-pre-15.04%29-Process)
 - **Introduction**
   - [Interface guide](Interface-guide)
   - [Implementation](Museum-and-gallery-implementation)
@@ -8,4 +15,6 @@
   - [Discovery, Connection & Operation](nodel-spec)
   - [Naming](Simple-names)
   - [Source Control](Source-control-considerations-when-using-git-or-hg-i.e.-ignore-files)
+- **Toolkit**
+  - [SSH](https://github.com/museumsvictoria/nodel/wiki/Scripting-Toolkit%3A-SSH-usage)
 
