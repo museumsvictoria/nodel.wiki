@@ -17,4 +17,3 @@ Notable features are listed below. Release and commit notes may include other mi
 * [[Signals/event no longer directly executable from user-interface]]
 * [['slow or dead locked' messages in diagnostics]]
 * [[hardLinksAddresses in bootstrap|hardLinksAddresses-in-bootstrap.json]]
-* [[Signals event no longer directly executable from user interface|Signals-event-no-longer-directly-executable-from-user-interface]]
