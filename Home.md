@@ -28,7 +28,7 @@
 - [[SSH-usage|Scripting-Toolkit:-SSH-usage]]
 
 ## Changes 🌅
-- [[v2.1 revision changes and issues]]
+- [[v2.1 revision changes and issues|Revision-changes-and-issues]]
 
 ## Articles 📰
 
