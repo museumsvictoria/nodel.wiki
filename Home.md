@@ -1,7 +1,7 @@
 ![Nodel](http://nodel.io/img/logo-nodel.png)
 ***
 
-## Installation 🛠
+## Installation 💻
 ### Windows
 - [[Portable (with App Launcher)|Portable-install-of-Nodel-and-App-Launcher-on-a-blank-Windows-client]]
 - [[Windows service|Install-Nodel-as-a-Windows-service]]
@@ -18,7 +18,19 @@
 - [[Interface guide]]
 - [[Museum and gallery implementation]]
 - [[Node Configuration Examples]]
+
+## Conventions 📏
+- [[Discovery, Connection & Operation|nodel-spec]]
+- [[Naming|Simple-names]]
+- [[Source control|Source-control-considerations-when-using-git-or-hg-i.e.-ignore-files]]
+
+## Toolkit 🔧
+- [[SSH-usage|Scripting-Toolkit:-SSH-usage]]
+
+## Changes 🌅
 - [[Revision changes and issues]]
+- [[hardLinksAddresses in bootstrap|hardLinksAddresses-in-bootstrap.json]]
+- [[Signals event no longer directly executable from user interface|Signals-event-no-longer-directly-executable-from-user-interface]]
 
 ## Articles 📰
 
