@@ -28,9 +28,7 @@
 - [[SSH-usage|Scripting-Toolkit:-SSH-usage]]
 
 ## Changes 🌅
-- [[Revision changes and issues]]
-- [[hardLinksAddresses in bootstrap|hardLinksAddresses-in-bootstrap.json]]
-- [[Signals event no longer directly executable from user interface|Signals-event-no-longer-directly-executable-from-user-interface]]
+- [[v2.1 revision changes and issues]]
 
 ## Articles 📰
 
