@@ -6,16 +6,16 @@ sudo cp nodelHost-<nodelversion>.jar /opt/nodel/nodel.jar
 
 Install Java.
 ```
-sudo apt install apt-transport-https ca-certificates wget dirmngr gnupg software-properties-common
+sudo apt install -y apt-transport-https ca-certificates wget dirmngr gnupg software-properties-common
 wget -qO - https://adoptopenjdk.jfrog.io/adoptopenjdk/api/gpg/key/public | sudo apt-key add -
 sudo add-apt-repository --yes https://adoptopenjdk.jfrog.io/adoptopenjdk/deb/
-sudo apt update
-sudo apt install adoptopenjdk-8-hotspot-jre
+sudo apt update -y
+sudo apt install -y adoptopenjdk-8-hotspot-jre
 ```
 
 Install JSVC
 ```
-sudo apt-get install jsvc
+sudo apt-get install -y jsvc
 ```
 
 Verify installation.
