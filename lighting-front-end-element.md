@@ -1,5 +1,7 @@
 # The `<lighting>` front-end element
 
+![image](https://user-images.githubusercontent.com/1762090/123882329-ecb58c80-d989-11eb-9c8c-1914374d5639.png)
+
  ```xml
    <!-- acting like a simple color picker: -->
    <lighting options='rgb' />
