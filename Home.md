@@ -27,6 +27,9 @@
 ## Toolkit 🔧
 - [[SSH-usage|Scripting-Toolkit:-SSH-usage]]
 
+## Frontends 🎨
+- [[\<lighting\> element|lighting-front-end-element]]
+
 ## Changes 🌅
 - [[v2.1 revision changes and issues|Revision-changes-and-issues]]
 
