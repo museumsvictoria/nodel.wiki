@@ -28,6 +28,11 @@ If required, change the default Java version to 8.
 sudo update-alternatives --config java
 ```
 
+Set user permissions for Nodel directory
+```
+sudo chown -R nodel.nodel /opt/nodel
+```
+
 Run on the console (for testing):
 ```
 cd /opt/nodel
@@ -78,11 +83,6 @@ Press ctrl-x to exit and save the file
 Configure Armbian to automatically create the folder for .pid on startup
 ```
 sudo sh -c "echo 'd /var/run/nodel 0755 nodel nodel' > /usr/lib/tmpfiles.d/nodel.conf"
-```
-
-Set user permissions for Nodel directory
-```
-sudo chown -R nodel.nodel /opt/nodel
 ```
 
 Add to startup
