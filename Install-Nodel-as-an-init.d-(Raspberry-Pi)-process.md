@@ -31,7 +31,7 @@ java -version
 
 If you do not see the Java version number, install Java.
 ```
-sudo apt-get update && sudo apt-get install oracle-java7-jdk
+sudo apt-get update && sudo apt-get install oracle-java8-jre
 ```
 
 Repeat the test above to verify installation.
