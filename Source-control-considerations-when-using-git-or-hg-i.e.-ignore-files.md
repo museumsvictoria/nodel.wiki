@@ -28,6 +28,9 @@ webui_cache
 # Script dynamic files
 *.class
 .nodel/
+
+# official recipes git repo
+nodel-official-recipes/
 ```
 
 **.hgignore** file:
