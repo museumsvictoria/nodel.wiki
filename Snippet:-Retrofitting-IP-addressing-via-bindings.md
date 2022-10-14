@@ -8,8 +8,9 @@ local_event_IPAddress = LocalEvent({ 'schema': { 'type': 'string' }})
 
 def remote_event_IPAddress(arg):
   if is_blank(param_ipAddress) and local_event_IPAddress.getArg() != arg:
-      console.info('IP address updated to %s!' % arg)
       local_event_IPAddress.emit(arg)
+      dest = '%s:%s' % (ipAddr, param_port or DEFAULT_PORT)
+      console.info('IP address updated! Will connect to TCP %s' % dest)
       tcp.setDest(dest)
 ```
 
