@@ -4,6 +4,13 @@ This snippet shows how the recipe can be easily converted.
 
 Near the top of the recipe:
 ```python
+
+# ...existing ...
+
+param_ipAddress = LocalEvent({ 'schema': { 'type': 'string', 'hint': '(overrides IP Address binding)' }})
+
+# ...
+
 local_event_IPAddress = LocalEvent({ 'schema': { 'type': 'string' }})
 
 def remote_event_IPAddress(arg):
