@@ -68,4 +68,7 @@ _*schema*
 # official recipes git repo
 nodel-official-recipes/
 
+# any JVM crash dumps
+hs_err_pid*.log
+
 ```
