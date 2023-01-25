@@ -31,6 +31,12 @@ webui_cache
 
 # official recipes git repo
 nodel-official-recipes/
+
+# node.js remnants
+node_modules/
+
+# any JVM crash dumps
+hs_err_pid*.log
 ```
 
 **.hgignore** file:
