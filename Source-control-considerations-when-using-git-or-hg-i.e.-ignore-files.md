@@ -6,6 +6,7 @@
 *.zip
 *.exe
 *.7z
+*.gz
 
  # source control or development tools related
 .hg
@@ -24,6 +25,9 @@ webui_cache
 *_example*
 *_backup*
 *_schema*
+
+# Ignored nodes
+nodes/_*
 
 # Script dynamic files
 *.class
