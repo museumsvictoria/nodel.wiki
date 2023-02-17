@@ -39,11 +39,15 @@ nodel-official-recipes/
 # node.js remnants
 node_modules/
 
-# any JVM crash dumps
-hs_err_pid*.log
+# anything logging
+*.log
+/log/*
+/logs/*
+# any JVM crash dumps will be included i.e. hs_err_pid*.log
+
 ```
 
-**.hgignore** file:
+**.hgignore** file (not common anymore, unsupported)
 ```
 syntax: glob
 
