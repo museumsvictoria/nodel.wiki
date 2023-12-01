@@ -43,7 +43,13 @@ node_modules/
 *.log
 /log/*
 /logs/*
-# any JVM crash dumps will be included i.e. hs_err_pid*.log
+
+# any JVM crash dumps will be included
+# e.g. hs_err_pid*.log (covered above), Snap._____.trc, core.____.dmp, heapdump._____.phd, javacore._____.txt
+javacore*.txt
+heapdump*.phd
+*.dmp
+*.trc
 
 ```
 
