@@ -51,44 +51,7 @@ heapdump*.phd
 *.dmp
 *.trc
 
-```
-
-**.hgignore** file (not common anymore, unsupported)
-```
-syntax: glob
-
-# typical large binaries
-*.jar
-*.exe
-*.zip
-*.7z
-
- # other source control or development tools related
-.git
-.gitignore
-
-# Nodel Host dynamic files
-.lastHTTPPort
-_instance.lock
-_lastError.txt
-.version
-
-# Nodel Host embedded content
-webui_cache
-
-# Script metadata or example files
-*_backup*
-_*example*
-_*schema*
-
-# Script dynamic files
-*.class
-.nodel/
-
-# official recipes git repo
-nodel-official-recipes/
-
-# any JVM crash dumps
-hs_err_pid*.log
-
+# commons binaries folder
+bin/
+service/
 ```
