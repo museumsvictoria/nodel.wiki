@@ -5,8 +5,11 @@
 *.jar
 *.zip
 *.exe
+*.dll
 *.7z
 *.gz
+*.tar
+*.apk
 
  # source control or development tools related
 .hg
