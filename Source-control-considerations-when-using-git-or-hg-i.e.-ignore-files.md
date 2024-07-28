@@ -1,6 +1,8 @@
 ### Example 'ignore' files ###
 **.gitignore** file:
 ```
+# NODEL START
+
 # typical large binaries
 *.jar
 *.zip
@@ -10,6 +12,11 @@
 *.gz
 *.tar
 *.apk
+
+# backup files
+.save
+.backup
+.bac
 
  # source control or development tools related
 .hg
@@ -57,4 +64,6 @@ heapdump*.phd
 # commons binaries folder
 bin/
 service/
+
+# NODEL END
 ```
