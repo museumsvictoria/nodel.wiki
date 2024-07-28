@@ -14,9 +14,9 @@
 *.apk
 
 # backup files
-.save
-.backup
-.bac
+*.save
+*.backup
+*.bac
 
  # source control or development tools related
 .hg
