@@ -1,7 +1,7 @@
 ```batch
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :: TITLE   :	Auto-Launch Nodel Process Node                         ::
-:: AUTHOR  :    Julien de-Sainte-Croix                                 ::
+:: AUTHOR  :    Julien de Sainte-Croix                                 ::
 :: VERSION :    2.0.1                                                  ::
 :: EDIT    :	9.03.2022                                              ::
 :: INFO	   :	Launch nodel, maybe kill explorer.                     ::
