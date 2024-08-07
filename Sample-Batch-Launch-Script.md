@@ -1,3 +1,5 @@
+`launch_nodel.bat`
+> Place a shortcut to this file in `shell:startup` directory, e.g. `%AppData%\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
 ```batch
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :: TITLE   :	Auto-Launch Nodel Process Node                         ::
