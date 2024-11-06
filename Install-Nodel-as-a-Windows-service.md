@@ -57,6 +57,12 @@ C:\Nodel\bin\nodelsvc.exe //IS --DisplayName "Nodel"  ^
 ### 6. Start service
 `C:\Nodel\bin\nodelsvc.exe //RS`
 
+### NON-SERVICE EXECUTION
+You can skip the service registration and start sections and simply run Nodel using:
+```
+C:\Nodel> .\bin\jdk1.8.0_432\java -jar C:\Nodel\bin\nodelhost-lumi-release-t20-20230516-2.2.1-rev604.jar
+```
+
 ## Footnotes
 
 † The [Amazon Corretto 8 project](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html) is highly recommended
