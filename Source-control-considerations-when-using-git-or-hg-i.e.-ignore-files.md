@@ -65,5 +65,8 @@ heapdump*.phd
 bin/
 service/
 
+# apple metadata
+.DS_Store
+
 # NODEL END
 ```
