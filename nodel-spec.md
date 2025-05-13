@@ -2,7 +2,7 @@
 
 ## Discovery
 
-Client multicasts:
+Client multicasts[^1]:
 ```json
 { "discovery": "*", "types": ["tcp", "http"] }
 ```
@@ -47,3 +47,6 @@ Server sends:
 
 # Names
 See https://github.com/museumsvictoria/nodel/wiki/Simple-names
+
+
+[^1]: By default Nodel uses `224.0.0.252`, port **5354**
