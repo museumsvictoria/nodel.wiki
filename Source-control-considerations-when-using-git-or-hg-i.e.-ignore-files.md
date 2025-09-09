@@ -1,7 +1,7 @@
 ### Example 'ignore' files ###
 **.gitignore** file:
 ```
-# NODEL START
+# NODEL START 25-09-09
 
 # typical large binaries
 *.jar
@@ -68,5 +68,5 @@ service/
 # apple metadata
 .DS_Store
 
-# NODEL END
+# NODEL END 25-09-09
 ```
