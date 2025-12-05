@@ -1,6 +1,30 @@
 A place to share tips and tricks, code snippets for Nodel Dashboards
 Also see Example Dashboards
 
+## Page Groups
+Use **pagegroup** to group pages, creates a dropdown selection, handy for when you have heaps of pages on a dashboard!
+
+```xml
+<pagegroup title='L2 Meeting Room Switches'>
+  <page title='Fountain Lakes'>
+    ...
+ </page>
+ <page title='Darkwood'>
+    ...
+ </page>
+</pagegroup>
+```
+
+![pagegroups](https://github.com/user-attachments/assets/3b3fb253-c571-4789-8471-7da4da548dce)
+
+## XML Comments syntax
+
+`<!-- This is an XML comment -->`
+
+_Note: The sequence **'--'** is not allowed within the content of an XML comment, as it can prematurely terminate the comment._
+ 
+
+
 ## Groups / Text
 ```xml
 <group>
