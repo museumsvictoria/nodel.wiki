@@ -13,16 +13,16 @@ Works well with background images and transparency
 
 ## Blurs
 
-/* Apply initial blur to images */
-img {
-filter: blur(5px);
-transition: filter 0.3s ease; /* Smooth transition */
-}
+`/* Apply initial blur to images */`
+`img {`
+`filter: blur(5px);`
+`transition: filter 0.3s ease; /* Smooth transition */`
+`}`
 
-/* Remove blur on hover */
-img:hover {
-filter: blur(0);
-}
+`/* Remove blur on hover */`
+`img:hover {`
+`filter: blur(0);`
+`}`
 
 
 
