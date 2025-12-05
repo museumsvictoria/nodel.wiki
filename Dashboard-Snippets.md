@@ -1,16 +1,17 @@
-# Text formatting 
-## Groups / Text
+A place to share tips and tricks, code snippets for Nodel Dashboards
+Also see Example Dashboards
 
+## Groups / Text
+```xml
 <group>
 <text>
 Group tag will place element in a visual group. Text tag is good practice, and could be dynamically controlled.
 Works well with background images and transparency 
 </text>
 </group>
+```
 
-
-
-### Blur
+## Image Blur
 Being able to blur an img tag, until hovered over or touched, as a basic privacy filter for meeting room screenshots.
 
 ![css_blur](https://github.com/user-attachments/assets/7aa968ec-ee67-4d9a-ac2e-ea826dfebdff)
@@ -31,4 +32,3 @@ filter: blur(0);
 ```
 
 
-See Example Dashboards 
