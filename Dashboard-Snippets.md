@@ -11,7 +11,8 @@ Works well with background images and transparency
 
 ## Custom CSS
 
-## Blurs
+### Blur
+Being able to blur an img tag, until hovered over or touched, as a basic privacy filter for meeting room screenshots. 
 
 `/* Apply initial blur to images */`
 `img {`
