@@ -70,4 +70,10 @@ filter: blur(0);
 ![pinLockcode](https://github.com/user-attachments/assets/d4095755-743e-4787-8518-8e9fef836e69)
 ![pinunlock](https://github.com/user-attachments/assets/fbbe5681-0756-42fa-8382-4343691b0dd0)
 
+## Confirm 
+_Are you sure you would like to continue?_
+```xml
+<partialswitch join='DEVICE_THAT_MIGHT_CAUSE_DAMAGE Power' confirm='true' />
+```
+![confirm](https://github.com/user-attachments/assets/0c054271-a438-48b2-8d31-8ba97073ef58)
 
