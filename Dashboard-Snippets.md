@@ -1,5 +1,6 @@
-A place to share tips and tricks, code snippets for Nodel Dashboards
-Also see Example Dashboards
+> [!TIP]
+> A place to share tips and tricks, code snippets for Nodel Dashboards
+> Also see Example Dashboards
 
 ## Page Groups
 Use **pagegroup** to group pages, creates a dropdown selection, handy for when you have heaps of pages on a dashboard!
@@ -20,8 +21,8 @@ Use **pagegroup** to group pages, creates a dropdown selection, handy for when y
 ## XML Comments syntax
 
 `<!-- This is an XML comment -->`
-
-_Note: The sequence **'--'** is not allowed within the content of an XML comment, as it can prematurely terminate the comment._
+> [!WARNING]
+> The sequence **'--'** is not allowed within the content of an XML comment, as it can prematurely terminate the comment._
  
 
 
@@ -77,3 +78,12 @@ _Are you sure you would like to continue?_
 ```
 ![confirm](https://github.com/user-attachments/assets/0c054271-a438-48b2-8d31-8ba97073ef58)
 
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
