@@ -1,6 +1,23 @@
 > [!TIP]
-> A place to share tips and tricks, code snippets for Nodel Dashboards
-> Also see Example Dashboards
+> A place to share tips and tricks, code snippets for Nodel Dashboards. Also see Example Dashboards in front end recipe.
+
+> [!IMPORTANT]
+> To Add list: 
+- Status Levels / Colours, 
+- Meters
+- Dynamic Dropdowns (Router Sources/Playlists)
+- Auto Binding code
+- Multiple Actions on one button code
+- ability to be able to select text code
+- Grids
+- GIFs
+- QR Codes (covered in example dashboard)
+- column sizing
+- custom ccs icons (screen up/down)
+- backgound images / tiling
+- logos on header
+- parameter screen on dashboards
+
 
 ## Page Groups
 Use **pagegroup** to group pages, creates a dropdown selection, handy for when you have heaps of pages on a dashboard!
@@ -79,11 +96,9 @@ _Are you sure you would like to continue?_
 ![confirm](https://github.com/user-attachments/assets/0c054271-a438-48b2-8d31-8ba97073ef58)
 
 
+
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
 
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
