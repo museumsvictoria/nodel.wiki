@@ -55,4 +55,19 @@ filter: blur(0);
 }
 ```
 
+## AdminEnabled Pin Locks
+
+```xml
+<button join="AdminEnabled" confirm="code" arg="true" showevent="AdminDisabled">
+  <icon lib="fa" size="3" type="lock" style="fas block" />
+</button>
+<button join="AdminEnabled" arg="false" showevent="AdminEnabled">
+  <icon lib="fa" size="3" type="lock-open" style="fas block" />
+</button>
+```
+
+![pinLocked](https://github.com/user-attachments/assets/ca33bd16-e225-48ed-ba8d-08867b58bcd8)
+![pinLockcode](https://github.com/user-attachments/assets/d4095755-743e-4787-8518-8e9fef836e69)
+![pinunlock](https://github.com/user-attachments/assets/fbbe5681-0756-42fa-8382-4343691b0dd0)
+
 
