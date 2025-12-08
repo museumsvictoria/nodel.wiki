@@ -88,12 +88,40 @@ filter: blur(0);
 ![pinLockcode](https://github.com/user-attachments/assets/d4095755-743e-4787-8518-8e9fef836e69)
 ![pinunlock](https://github.com/user-attachments/assets/fbbe5681-0756-42fa-8382-4343691b0dd0)
 
+_custom_lockout.py_
+```python
+local_event_ConfirmCode = LocalEvent({ "schema": { "type": "string" }})
+
+RESET_INT = 1 # mins
+
+local_event_AdminEnabled = LocalEvent({ "schema": { "type": "boolean" }})
+local_event_AdminDisabled = LocalEvent({ "schema": { "type": "boolean" }})
+
+@after_main
+def resetAdminSession():
+  local_event_AdminEnabled.emit(False)
+  local_event_AdminDisabled.emit(True)
+  timer_admin.stop()
+
+timer_admin = Timer(resetAdminSession, RESET_INT*60, stopped=True) # every 10 minutes
+
+@local_action({})
+def AdminEnabled(arg):
+  console.info('Admin Enabled %s' % arg)
+  local_event_AdminEnabled.emit(arg)
+  local_event_AdminDisabled.emit(not arg)
+  timer_admin.setInterval(RESET_INT*60)
+  timer_admin.start()
+```
+
 ## Confirm 
 _Are you sure you would like to continue?_
 ```xml
 <partialswitch join='DEVICE_THAT_MIGHT_CAUSE_DAMAGE Power' confirm='true' />
 ```
 ![confirm](https://github.com/user-attachments/assets/0c054271-a438-48b2-8d31-8ba97073ef58)
+
+
 
 
 
