@@ -1,9 +1,6 @@
-# A Dropdown style selection lists could have simple fixed or dynamic values.
+## Example with fixed values
 
 <img width="746" height="363" alt="selection" src="https://github.com/user-attachments/assets/c892642b-2634-41f9-b0f2-8795906634f0" />
-
-
-## Example with fixed values
 
 The dropbox selection values are specified using the xml item value tags
 
