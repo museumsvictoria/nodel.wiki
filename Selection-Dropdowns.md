@@ -3,7 +3,7 @@
 <img width="746" height="363" alt="selection" src="https://github.com/user-attachments/assets/c892642b-2634-41f9-b0f2-8795906634f0" />
 
 
-## Example with fixed values, specified in the xml Values
+## Example with fixed values, specified in the xml item value tags
 
 ```
 <page title='Selection Demo'>  
@@ -46,3 +46,5 @@ def selectPreset(arg):
   console.info('selectPreset arg: [%s]' % arg)
   # do something cool 
 ```
+
+
