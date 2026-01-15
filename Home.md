@@ -30,6 +30,7 @@
 ## Frontends 🎨
 - [[\<lighting\> element|lighting-front-end-element]]
 - [[Dashboard-Snippets |Dashboard-Snippets]]
+- [[Selection-Dropdowns|Selection-Dropdowns]]
 
 ## Changes 🌅
 - [[v2.1 revision changes and issues|Revision-changes-and-issues]]
