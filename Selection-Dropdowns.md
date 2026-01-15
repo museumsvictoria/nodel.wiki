@@ -67,7 +67,7 @@ _index.xml_
 > In this case, the Remote Event account playlist items come from the local event 'AccountPlaylist' in this 'ACMI BGM Player Zone 1' node
 
 The custom code is added to the dashboard code to fetch that remote event and make it available to the dashboard.
-_reminder! don't forget to restart the node when editing custom scripts_
+
 
 _custom_getAccountData.py_
 ```
