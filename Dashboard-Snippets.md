@@ -122,11 +122,9 @@ _Are you sure you would like to continue?_
 ![confirm](https://github.com/user-attachments/assets/0c054271-a438-48b2-8d31-8ba97073ef58)
 
 
-
-
-
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+## Hyperlinks + Landing Nodes
+_inc specifiying a particular xml frontend/dashboard file (note &****amp;**** required to literal ampersand in xml)
+```xml
+<link url='http://<URL>/nodes/landing/goto?node<NODE NAME>&amp;suffix=frontend.xml'>Frontend.xml</link>
+<link url='http://<URL>/nodes/landing/goto?node<NODE NAME>'>Main page</link>
+```
