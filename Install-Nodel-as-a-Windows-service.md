@@ -14,9 +14,9 @@ C:\Nodel\bin
   1. download the latest Nodel JAR file 
      - find the latest from [nodel/releases](https://github.com/museumsvictoria/nodel/releases)
      - copy into `C:\Nodel`
-  2. download the latest JDK for Java 8†
-     - link to latest [amazon-corretto-8-x64-windows-jdk.zip download](https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.zip)
-     - extract into `C:\Nodel\bin` e.g. `C:\Nodel\bin\jdk1.8.0_432`
+  2. download the latest JDK for Java 21†
+     - link to latest [amazon-corretto-21-x64-windows-jdk.zip](https://corretto.aws/downloads/latest/amazon-corretto-21-x64-windows-jdk.zip)
+     - extract into `C:\Nodel\bin` e.g. `C:\Nodel\bin\jdk21.0.11_10`
   3. download the service bindings executables‡
      - link to [binaries](https://downloads.apache.org/commons/daemon/binaries/)
        - see **windows** folder -> **commons-daemon-1.4.0-bin-windows.zip** (was v1.4.0 at time of writing)
@@ -32,14 +32,14 @@ C:\Nodel\bin                                         # folder
 C:\Nodel\bin\nodelsvc.exe                            # service executuble 
 C:\Nodel\bin\nodelsvcw.exe                           # service management application
 C:\Nodel\bin\nodelhost-release-2.2.1-rev508.jar      # latest nodel version
-C:\Nodel\bin\jdk1.8.0_432                            # JVM root, "java home"
+C:\Nodel\bin\jdk21.0.11_10                           # JVM root, JAVA_HOME
 ```
 
 ### 5. Register and configure service
 ```log
 C:\Nodel\bin\nodelsvc.exe //IS --DisplayName "Nodel"  ^
    --Description "The Nodel project."  ^
-   --Jvm C:\Nodel\bin\jdk1.8.0_432\jre\bin\server\jvm.dll  ^
+   --Jvm C:\Nodel\bin\jdk21.0.11_10\bin\server\jvm.dll  ^
    --Startup auto  ^
    --StartMode jvm  ^
    --StartClass org.nodel.nodelhost.Service  ^
@@ -51,7 +51,7 @@ C:\Nodel\bin\nodelsvc.exe //IS --DisplayName "Nodel"  ^
    --StopMethod stop  ^
    --StopTimeout 60  ^
    --LogPath .\logs  ^
-   --Classpath C:\Nodel\bin\nodelhost-lumi-release-t20-20230516-2.2.1-rev604.jar
+   --Classpath C:\Nodel\bin\nodelhost-2.2.1-rev604.jar
 ```
 
 ### 6. Start service
@@ -60,11 +60,11 @@ C:\Nodel\bin\nodelsvc.exe //IS --DisplayName "Nodel"  ^
 ### NON-SERVICE EXECUTION
 You can skip the service registration and start sections and simply run Nodel using:
 ```
-C:\Nodel> .\bin\jdk1.8.0_432\java -jar C:\Nodel\bin\nodelhost-lumi-release-t20-20230516-2.2.1-rev604.jar
+C:\Nodel> .\bin\jdk21.0.11_10\bin\java -jar C:\Nodel\bin\C:\Nodel\bin\nodelhost-2.2.1-rev604.jar
 ```
 
 ## Footnotes
 
-† The [Amazon Corretto 8 project](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html) is highly recommended
+† The [Amazon Corretto 21 project](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html) is highly recommended
 
 ‡ They're known as the **Procrun** Windows binaries from the [Apache Commons Daemon project](https://commons.apache.org/proper/commons-daemon/)
